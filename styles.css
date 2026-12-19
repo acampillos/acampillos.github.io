@@ -54,6 +54,9 @@ h2{font:600 .95rem/1.2 var(--sans);letter-spacing:.02em;margin:0 0 12px;padding-
 .btn{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--rule);padding:12px 16px;color:var(--ink);text-decoration:none;font:500 1rem var(--sans);transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease)}
 .btn:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .btn svg{width:18px;height:18px;flex:none}
+.lbl{display:inline-flex;align-items:center;gap:10px}
+.theme{display:inline-flex;align-items:center;gap:8px}
+.theme svg{width:16px;height:16px}
 
 /* Body: index + content */
 .body{max-width:1240px;margin:0 auto;padding:0 32px 96px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;border-top:1px solid var(--hair);padding-top:40px}
@@ -76,8 +79,6 @@ p{margin:0 0 1em;text-wrap:pretty}
 .job p{margin:6px 0 0}
 .job ul{margin:8px 0 0;padding-left:1.1em}
 .job li{margin:0 0 4px}
-section p,.job ul{max-width:40rem}
-@media (min-width:1200px){.skills dd{padding-right:6rem}}
 .co{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font:400 .875rem/1.45 var(--sans);color:var(--ink-2)}
 .co strong{color:var(--ink);font-size:1.0625rem;font-weight:600}
 .co .when{font-size:.8125rem}
@@ -86,10 +87,13 @@ section p,.job ul{max-width:40rem}
 .job ul+.pos,.job p+.pos{margin-top:18px}
 .pos+.pos{margin-top:10px}
 
-.repo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;padding:24px 0;border-bottom:1px solid var(--hair)}
+.repo{position:relative;padding:24px 0;border-bottom:1px solid var(--hair)}
 .repo:first-of-type{padding-top:0}
+.repo h3{padding-right:12rem}
+.repo .stars{position:absolute;right:0;top:24px}
+.repo:first-of-type .stars{top:0}
 .repo p{margin:8px 0 0}
-.repo ul{margin:8px 0 0;padding-left:1.1em;max-width:40rem}
+.repo ul{margin:8px 0 0;padding-left:1.1em}
 .repo li{margin:0 0 4px}
 .repo .stack{font:400 .9375rem/1.5 var(--mono);color:var(--ink-2)}
 .repo .stars{font:400 .9375rem var(--mono);color:var(--ink-2);white-space:nowrap}
@@ -131,7 +135,8 @@ section p,.job ul{max-width:40rem}
   .job{grid-template-columns:1fr;gap:10px}
   .co{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 10px}
   .skills{grid-template-columns:1fr}
-  .repo{grid-template-columns:1fr}
+  .repo h3{padding-right:0}
+  .repo .stars,.repo:first-of-type .stars{position:static;margin-top:8px}
   
   .skills dt{border-bottom:0;padding-bottom:0}
 }
