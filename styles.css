@@ -94,6 +94,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .repo .stars{position:absolute;right:0;top:24px}
 .repo:first-of-type .stars{top:0}
 .repo p{margin:8px 0 0}
+.repo .thesis{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}
 .repo ul{margin:8px 0 0;padding-left:1.1em}
 .repo li{margin:0 0 4px}
 .repo .stack{font:400 .9375rem/1.5 var(--mono);color:var(--ink-2)}
