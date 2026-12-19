@@ -44,7 +44,7 @@ a:hover{text-decoration-thickness:2px}
 .draft{background:var(--ink);color:var(--paper);font:500 .875rem/1.4 var(--sans);padding:8px 24px;text-align:center}
 
 /* Hero: a profile header */
-.hero{max-width:1240px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px 48px;align-items:end}
+.hero{position:relative;max-width:1240px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px 48px;align-items:end}
 h1{font:600 clamp(2.5rem,6.2vw,4.75rem)/1.02 var(--sans);letter-spacing:-.03em;margin:0 0 14px;text-wrap:balance}
 .role{font:500 clamp(1.4rem,2.6vw,1.9rem)/1.25 var(--sans);margin:0 0 10px}
 .tagline{font:400 1.125rem/1.5 var(--serif);color:var(--ink-2);margin:0 0 18px}
@@ -63,26 +63,34 @@ h2{font:600 .95rem/1.2 var(--sans);letter-spacing:.02em;margin:0 0 12px;padding-
 .index a{display:block;padding:9px 0;border-bottom:1px solid var(--hair);color:var(--ink-2);text-decoration:none}
 .index a:hover{color:var(--ink)}
 .index a[aria-current="true"]{color:var(--accent);font-weight:600}
-main{max-width:46rem;min-width:0}
+main{max-width:58rem;min-width:0}
 section{margin:0 0 64px}
 section>h2{font:600 1.75rem/1.2 var(--sans);letter-spacing:-.01em;border-bottom:2px solid var(--rule);padding-bottom:10px;margin:0 0 24px}
 h3{font:600 1.25rem/1.3 var(--sans);margin:0 0 4px}
 p{margin:0 0 1em;text-wrap:pretty}
 .muted{color:var(--ink-2)}
 
-.job{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--hair)}
+.job{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:32px;padding:20px 0;border-bottom:1px solid var(--hair)}
 .job:first-of-type{padding-top:0}
 .when{font:400 .9375rem/1.5 var(--mono);color:var(--ink-2)}
 .job p{margin:6px 0 0}
 .job ul{margin:8px 0 0;padding-left:1.1em}
 .job li{margin:0 0 4px}
-.job .where{font:400 .9375rem/1.5 var(--sans)}
-.where strong{color:var(--ink);font-weight:600}
-.job p.prev{font-size:.875rem;font-style:italic;margin-top:8px;padding-left:10px;border-left:2px solid var(--hair)}
+section p,.job ul{max-width:40rem}
+@media (min-width:1200px){.skills dd{padding-right:6rem}}
+.co{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font:400 .875rem/1.45 var(--sans);color:var(--ink-2)}
+.co strong{color:var(--ink);font-size:1.0625rem;font-weight:600}
+.co .when{font-size:.8125rem}
+.pos{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}
+.pos h3{margin:0}
+.job ul+.pos,.job p+.pos{margin-top:18px}
+.pos+.pos{margin-top:10px}
 
 .repo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;padding:24px 0;border-bottom:1px solid var(--hair)}
 .repo:first-of-type{padding-top:0}
 .repo p{margin:8px 0 0}
+.repo ul{margin:8px 0 0;padding-left:1.1em;max-width:40rem}
+.repo li{margin:0 0 4px}
 .repo .stack{font:400 .9375rem/1.5 var(--mono);color:var(--ink-2)}
 .repo .stars{font:400 .9375rem var(--mono);color:var(--ink-2);white-space:nowrap}
 
@@ -96,7 +104,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .plain{list-style:none;margin:0;padding:0}
 .plain li{display:flex;justify-content:space-between;gap:24px;padding:10px 0;border-bottom:1px solid var(--hair)}
 .plain .when{text-align:right;flex:none}
-.theme{position:fixed;right:16px;bottom:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 .875rem var(--sans);padding:8px 12px;cursor:pointer}
+.theme{position:absolute;right:32px;top:16px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 .875rem var(--sans);padding:8px 12px;cursor:pointer}
 .theme:hover{background:var(--ink);color:var(--paper)}
 
 /* One authored moment: the header settles into place */
@@ -119,8 +127,11 @@ p{margin:0 0 1em;text-wrap:pretty}
 }
 @media (max-width:600px){
   .hero,.body{padding-left:20px;padding-right:20px}
-  .job{grid-template-columns:1fr;gap:4px}
+  .theme{right:20px;top:12px;padding:6px 10px}
+  .job{grid-template-columns:1fr;gap:10px}
+  .co{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 10px}
   .skills{grid-template-columns:1fr}
+  .repo{grid-template-columns:1fr}
   
   .skills dt{border-bottom:0;padding-bottom:0}
 }
@@ -133,7 +144,10 @@ p{margin:0 0 1em;text-wrap:pretty}
   .draft,.theme,.index,.skip{display:none}
   .hero{padding:0 0 12pt;grid-template-columns:1fr}
   h1{font-size:26pt}
-  .links{display:none}
+  .links{display:flex;flex-direction:column;gap:2pt;margin-top:8pt}
+  .btn{justify-content:flex-start;border:0;padding:0;font-size:10pt}
+  .btn svg{display:none}
+  .btn::after{content:attr(href);font-weight:400}
   .body{display:block;padding:0;border-top:0 none}
   section{margin:0 0 14pt;break-inside:avoid-page}
   section>h2{font-size:13pt;margin-bottom:8pt}

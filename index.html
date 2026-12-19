@@ -10,17 +10,18 @@
 <meta property="og:title" content="Álvaro Campillos Delgado">
 <meta property="og:description" content="Senior Machine Learning Engineer. I build LLM systems, from idea to production.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero">
+  <button class="theme" type="button" id="theme" aria-label="Switch between light and dark theme">Theme</button>
   <div class="id">
     <h1>Álvaro Campillos Delgado</h1>
     <p class="role">Senior Machine Learning Engineer</p>
     <p class="tagline">I build LLM systems, from idea to production.</p>
-    <p class="meta">Edelman &nbsp;·&nbsp; M.Sc. Artificial Intelligence, Universidad de Sevilla &nbsp;·&nbsp; Sevilla, Spain. Remote</p>
+    <p class="meta">Edelman &nbsp;·&nbsp; M.Sc. Artificial Intelligence, Universidad de Sevilla &nbsp;·&nbsp; Sevilla, Spain (remote)</p>
   </div>
   <div class="links">
     <a class="btn" href="https://www.linkedin.com/in/alvarocampillosdelgado/" rel="me noopener">LinkedIn
@@ -67,20 +68,17 @@
       <h2>Experience</h2>
 
       <article class="job">
-        <div class="when">04/2025 – now</div>
+        <div class="co"><strong>Edelman</strong><span class="when">04/2025 – now</span><span>Madrid, Spain (remote)</span><span><a href="https://www.edelman.com/">Website</a> · <a href="https://www.linkedin.com/company/edelman/">LinkedIn</a></span></div>
         <div>
-          <h3>Senior Machine Learning Engineer</h3>
-          <p class="muted where"><strong>Edelman</strong> · Madrid, Spain. Remote · <a href="https://www.edelman.com/">Website</a> · <a href="https://www.linkedin.com/company/edelman/">LinkedIn</a></p>
-          <p class="muted prev">Machine Learning Engineer, 04/2025 – 12/2026</p>
+          <div class="pos"><h3>Senior Machine Learning Engineer</h3><span class="when">01/2027 – now</span></div>
+<div class="pos"><h3>Machine Learning Engineer</h3><span class="when">04/2025 – 12/2026</span></div>
         </div>
       </article>
 
       <article class="job">
-        <div class="when">02/2023 – 04/2025</div>
+        <div class="co"><strong>Medida</strong><span class="when">02/2023 – 04/2025</span><span>Málaga, Spain (remote)</span><span><a href="https://www.medida.com/">Website</a> · <a href="https://www.linkedin.com/company/medidainc/">LinkedIn</a></span></div>
         <div>
-          <h3>Data Scientist</h3>
-          <p class="muted where"><strong>Medida</strong> · Málaga, Spain. Remote · <a href="https://www.medida.com/">Website</a> · <a href="https://www.linkedin.com/company/medidainc/">LinkedIn</a></p>
-          <p class="muted prev">Junior Data Scientist, 02/2023 – 05/2024</p>
+          <div class="pos"><h3>Data Scientist</h3><span class="when">05/2024 – 04/2025</span></div>
           <p>I created data solutions in the R&amp;D department, from proofs of concept to early-stage production.</p>
           <ul>
             <li>Implemented a RAG-based Q&amp;A system for Confluence and external documents. It uses hybrid search, semantic chunking, summarization, metadata enrichment and reranking.</li>
@@ -89,14 +87,14 @@
             <li>Designed a content arbitrage pipeline. It turns trending topics into SEO-optimized multimedia content for web publishing and ads.</li>
             <li>Built SEO optimization tools with multilingual NLP: topic detection, entity recognition, keyword extraction and knowledge graphs.</li>
           </ul>
+<div class="pos"><h3>Junior Data Scientist</h3><span class="when">02/2023 – 05/2024</span></div>
         </div>
       </article>
 
       <article class="job">
-        <div class="when">10/2022 – 01/2023</div>
+        <div class="co"><strong>Indra</strong><span>Sevilla, Spain (remote)</span><span><a href="https://www.indragroup.com/">Website</a> · <a href="https://www.linkedin.com/company/indra/">LinkedIn</a></span></div>
         <div>
-          <h3>Big Data Developer</h3>
-          <p class="muted where"><strong>Indra</strong> · Sevilla, Spain. Remote · <a href="https://www.indragroup.com/">Website</a> · <a href="https://www.linkedin.com/company/indra/">LinkedIn</a></p>
+          <div class="pos"><h3>Big Data Developer</h3><span class="when">10/2022 – 01/2023</span></div>
           <ul>
             <li>Developed and maintained features of a telemetry data processing platform for the energy sector.</li>
             <li>Implemented and optimized ETL flows. I redesigned existing pipelines to improve performance and reduce latency.</li>
@@ -106,10 +104,9 @@
       </article>
 
       <article class="job">
-        <div class="when">07/2021 – 08/2022</div>
+        <div class="co"><strong>MrQ</strong><span>Hertfordshire, UK (remote, part-time)</span><span><a href="https://mrq.com/">Website</a> · <a href="https://www.linkedin.com/company/mrq/">LinkedIn</a></span></div>
         <div>
-          <h3>Junior Software Developer</h3>
-          <p class="muted where"><strong>MrQ</strong> · Hertfordshire, UK. Remote, part-time · <a href="https://mrq.com/">Website</a> · <a href="https://www.linkedin.com/company/mrq/">LinkedIn</a></p>
+          <div class="pos"><h3>Junior Software Developer</h3><span class="when">07/2021 – 08/2022</span></div>
           <ul>
             <li>Worked on microservices: new features and improvements to existing services.</li>
             <li>Helped build a microservice that manages and shows progressive jackpot updates from game providers on the lobby home page.</li>
@@ -126,22 +123,28 @@
         <div>
           <h3><a href="https://github.com/acampillos/social-media-nlp">Sentiment analysis on social media with language models</a></h3>
           <p class="muted">02/2024 – 06/2024. Master's thesis, Universidad de Sevilla.</p>
-          <p>This project compares ways to classify the sentiment of tweets as negative, neutral or positive, with the TweetEval dataset. It compares classical models, encoder-only transformers (BERT, DistilBERT, RoBERTa) and decoder-only language models (Phi-3, Mistral 7B). It measures performance, data needs, model size and efficiency.</p>
-          <p>Decoder-only models reached 0.72 weighted F1 (state of the art: 0.73) with only 5% of the training data. I built the training and fine-tuning pipelines with quantization, sharding and QLoRA, and tracked experiments with MLflow and Optuna. The project also includes an analysis of hashtags with graph modelling, semantic search and clustering.</p>
+          <p>Sentiment classification of tweets (TweetEval) across three generations of models: classical ML, BERT-style encoders and LLMs (Phi-3, Mistral 7B).</p>
+          <ul>
+            <li>LLMs stayed competitive with only 5% of the training data.</li>
+            <li>Fine-tuning pipelines with quantization, sharding and QLoRA, tracked with MLflow and Optuna.</li>
+          </ul>
           <p class="stack">Transformers, TGI, bitsandbytes, SentenceTransformers, scikit-learn, MLflow, Optuna</p>
         </div>
-        <div class="stars">14 stars</div>
+        <div class="stars" data-repo="acampillos/social-media-nlp">14 stars · 3 forks</div>
       </article>
 
       <article class="repo">
         <div>
           <h3><a href="https://github.com/acampillos/sepsis-prediction">Early prediction of sepsis with gradient boosting and deep learning</a></h3>
           <p class="muted">02/2022 – 06/2022. Bachelor's thesis, Universidad de Sevilla.</p>
-          <p>Sepsis is a life-threatening response to infection, and each hour of delayed treatment raises mortality. The project predicts its onset in intensive care patients from static and time-series clinical data (MIMIC-III), with a prediction horizon of up to 7 hours.</p>
-          <p>I trained tree-based models and recurrent networks (LSTM and GRU) with nested cross-validation, and tuned them with Bayesian optimization and a custom weighted AUPRC metric. The 7-hour model reached 0.575 AUPRC (state of the art: 0.4). The 1-hour model reached 0.9 AUC-ROC (state of the art: 0.92).</p>
+          <p>Sepsis onset prediction for intensive care patients, up to 7 hours ahead, from static and time-series data (MIMIC-III).</p>
+          <ul>
+            <li>Compared tree-based models with recurrent networks (LSTM, GRU).</li>
+            <li>Nested cross-validation and Bayesian hyperparameter optimization.</li>
+          </ul>
           <p class="stack">XGBoost, LSTM, GRU, scikit-learn, MIMIC-III</p>
         </div>
-        <div class="stars">30 stars</div>
+        <div class="stars" data-repo="acampillos/sepsis-prediction">31 stars · 10 forks</div>
       </article>
     </section>
 
@@ -184,7 +187,6 @@
   </main>
 </div>
 
-<button class="theme" type="button" id="theme" aria-label="Switch between light and dark theme">Theme</button>
 <script>
 (function(){
   var links=[].slice.call(document.querySelectorAll('.index a'));
@@ -206,6 +208,17 @@
     try{localStorage.setItem('theme',next)}catch(e){}
   });
 })();
+
+  // Live star and fork counts. The HTML values stay if the request fails.
+  document.querySelectorAll('[data-repo]').forEach(function (el) {
+    fetch('https://api.github.com/repos/' + el.dataset.repo)
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+      .then(function (d) {
+        var s = d.stargazers_count, f = d.forks_count;
+        el.textContent = s + (s === 1 ? ' star · ' : ' stars · ') + f + (f === 1 ? ' fork' : ' forks');
+      })
+      .catch(function () {});
+  });
 </script>
 </body>
 </html>
